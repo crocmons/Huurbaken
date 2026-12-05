@@ -26,6 +26,7 @@ With nothing set, submissions are logged to the server console (fine for local t
 Import the repo, set `NEXT_PUBLIC_SITE_URL` (your https URL) and the lead variables. HTTPS is automatic.
 
 ## Brand
+In this repo, check the public and src/app folders to get those logo files mentioned below:
 | | |
 |---|---|
 | Concept | "Baken" = beacon: a house with a light that guides owners to a fair exit |
